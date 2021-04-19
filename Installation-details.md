@@ -8,7 +8,7 @@ The following is a very detailed step by step installation of the NMJ_Analyzer -
 * On your Mac, type ‘terminal’ in spotlight search. A command line window pops up and type “python3 –version”. As a result, you should get “Python V3.x.x.” as an output (or the installed python version on your machine). If error pops up, you need to install python3 on your Mac OSX. 
 * To install python3 in your machine, please go to the following link: https://www.python.org/downloads/mac-osx/ 
 
-### **Windows: **
+### Windows: 
 * On your Windows machine: type “cmd” in Start menu. A command line window pops up and type “python —version” (python*hypen*hypen*version) or “python -V” to confirm it is installed. As a result, you should get “Python 3.x.x.” as an output (or the installed python version on your machine).. If error pops up, you need to install python3 on your machine. 
 * For simplicity, we use “Miniconda" environment to install python modules when working in windows. Please download Miniconda “32” or “64” depending of your machine https://docs.conda.io/en/latest/miniconda.html. This environment comes with Python 3.8 pre-installed by default. 
 * To confirm python is successfully installed in your machine, please type “miniconda” in the Start menu. A Miniconda command line should come up  (similar to the “cmd” command). 
@@ -29,6 +29,8 @@ Please install the following modules installation:
 ### **Mac OSX:**
 * pip3 installation is critical for NMJ-Analyser. If Python3 or older version is installed, pip3 comes installed by default. To confirm pip3 is pre-installed type “pip3 --version” in the command line of your Mac OSX.
 * If pip3 is not preinstalled by default. On the command line type “sudo easy_install pip” to install pip3 (please, notice the underscore between ´easy and install´). You will be required to type your administrative password. 
+
+![](https://user-images.githubusercontent.com/40060311/115224206-7d5b2b00-a104-11eb-9aa4-7b1240ef6f02.png)
 
 To install modules on your Mac OS X terminal type:
 * pip3 install scipy
@@ -57,7 +59,9 @@ Most of these packages should be installed by default. Please verified that all 
 
 Please notice that depending on the python/conda version some commands may change a 
 bit. If the “conda install ‘package_name’ “ won’t work, try replacing ‘conda by pip’: “ pip install ‘package_name’ “ in the same miniconda terminal.
-Please proceed to update previous installed packages if necessary when installing 		
+Please proceed to update previous installed packages if necessary when installing 
+
+		
  
 ## Step 3.- NMJ-Analyser installation
 ### Mac OSX
