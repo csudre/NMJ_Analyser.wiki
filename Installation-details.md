@@ -68,25 +68,27 @@ Please proceed to update previous installed packages if necessary when installin
 * At this stage, Python3 or older version and modules should be correctly installed. Please refer to the following link if have any troubles. https://pip.pypa.io/en/stable/installing/
 * Open the terminal and copy “pip3 install nmjanalyzer”. It will automatically start the installation. Please write exactly as it is to avoid errors. If errors persist, type in the command line “pip install -i https://test.pypi.org/simple/ nmjanalyzer”. The software is hosted at [https://pypi.org/project/nmjanalyzer/](https://pypi.org/project/nmjanalyzer/)
  
- 
+ ![](https://user-images.githubusercontent.com/40060311/115438276-1cffe280-a205-11eb-855e-bfda0f7bc6bc.png)
 
 * To start NMJ-Analyser interface, type “nmj_analyzer” in the terminal (nmj*underscore*analyzer) 
 
+![](https://user-images.githubusercontent.com/40060311/115438315-27ba7780-a205-11eb-8100-a4b98637ad71.png)
+
 * If GUI interface (see below) come up automatically, NMJ-Analyser is successfully installed.
 
-![](https://user-images.githubusercontent.com/40060311/115438276-1cffe280-a205-11eb-855e-bfda0f7bc6bc.png)
+![](https://user-images.githubusercontent.com/40060311/115438335-2db05880-a205-11eb-9db7-ed1d240e432d.png)
  
 
 ### Windows
 * After installation of conda, python and modules using the Miniconda terminal, type “pip install nmjanalyzer” in the miniconda terminal.
 * Then, type “nmj_analyzer” (or NMJ_ANALYZER) in the command line of the miniconda terminal. Depending on your computer properties, this make take few seconds or minutes.  
 
-![](https://user-images.githubusercontent.com/40060311/115438315-27ba7780-a205-11eb-8100-a4b98637ad71.png)
+![](https://user-images.githubusercontent.com/40060311/115438350-31dc7600-a205-11eb-9734-2c8f322dbbd1.png)
  
 ## Step 4.- Running NMJ_Analyzer
 * Download the MouseTest_sample.zip file from [https://github.com/csudre/NMJ_Analyser](https://github.com/csudre/NMJ_Analyser) (See below, click in “Code -> Download ZIP”)
  
-![](https://user-images.githubusercontent.com/40060311/115438335-2db05880-a205-11eb-9db7-ed1d240e432d.png)
+![](https://user-images.githubusercontent.com/40060311/115438362-34d76680-a205-11eb-85db-bdccad69e062.png)
 
 * Identify and unzip the MouseTest_sample.zip. file. You will find three files: Readme.txt, an .lsm file and a folder named “Image_sample” that contains samples images.
 & In the GUI interface window type the “X ” and “Z” values of your images. “X” refers to the pixel size and is dependent of the resolution of the image (“X” and “Y” axes). ẑ refers to slide interval of the Z-stack (projection). These parameters may vary across labs.
@@ -96,11 +98,11 @@ Please proceed to update previous installed packages if necessary when installin
 
 ### Mac OSX 
 
-![](https://user-images.githubusercontent.com/40060311/115438350-31dc7600-a205-11eb-9734-2c8f322dbbd1.png)
+![](https://user-images.githubusercontent.com/40060311/115438377-3a34b100-a205-11eb-98d7-4e3a6318fe36.png)
 
 ###  Windows
 
-![](https://user-images.githubusercontent.com/40060311/115438362-34d76680-a205-11eb-85db-bdccad69e062.png)
+![](https://user-images.githubusercontent.com/40060311/115438392-3dc83800-a205-11eb-9c7d-d3527e231679.png)
 
 
 * To run NMJ-Analyser, click on “Process”. Depending on the machine, it may take few seconds to minutes.
