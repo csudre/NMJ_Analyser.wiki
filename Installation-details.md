@@ -61,7 +61,7 @@ Please notice that depending on the python/conda version some commands may chang
 bit. If the “conda install ‘package_name’ “ won’t work, try replacing ‘conda by pip’: “ pip install ‘package_name’ “ in the same miniconda terminal.
 Please proceed to update previous installed packages if necessary when installing 
 
-		
+![](https://user-images.githubusercontent.com/40060311/115225885-8220de80-a106-11eb-98c2-06fdb02daf8f.png)		
  
 ## Step 3.- NMJ-Analyser installation
 ### Mac OSX
