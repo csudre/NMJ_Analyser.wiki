@@ -74,26 +74,33 @@ Please proceed to update previous installed packages if necessary when installin
 
 * If GUI interface (see below) come up automatically, NMJ-Analyser is successfully installed.
 
-
+![](https://user-images.githubusercontent.com/40060311/115438276-1cffe280-a205-11eb-855e-bfda0f7bc6bc.png)
  
 
 ### Windows
 * After installation of conda, python and modules using the Miniconda terminal, type “pip install nmjanalyzer” in the miniconda terminal.
 * Then, type “nmj_analyzer” (or NMJ_ANALYZER) in the command line of the miniconda terminal. Depending on your computer properties, this make take few seconds or minutes.  
+
+![](https://user-images.githubusercontent.com/40060311/115438315-27ba7780-a205-11eb-8100-a4b98637ad71.png)
  
 ## Step 4.- Running NMJ_Analyzer
 * Download the MouseTest_sample.zip file from [https://github.com/csudre/NMJ_Analyser](https://github.com/csudre/NMJ_Analyser) (See below, click in “Code -> Download ZIP”)
  
+![](https://user-images.githubusercontent.com/40060311/115438335-2db05880-a205-11eb-9db7-ed1d240e432d.png)
 
 * Identify and unzip the MouseTest_sample.zip. file. You will find three files: Readme.txt, an .lsm file and a folder named “Image_sample” that contains samples images.
 & In the GUI interface window type the “X ” and “Z” values of your images. “X” refers to the pixel size and is dependent of the resolution of the image (“X” and “Y” axes). ẑ refers to slide interval of the Z-stack (projection). These parameters may vary across labs.
 * Threshold is setup at 64. Users can find their own threshold depending of the intensity of their image signals and quality of staining. 
 * Set up the “path to images” and “path to save output” (see below). 
 
+
 ### Mac OSX 
 
+![](https://user-images.githubusercontent.com/40060311/115438350-31dc7600-a205-11eb-9734-2c8f322dbbd1.png)
+
 ###  Windows
- 
+
+![](https://user-images.githubusercontent.com/40060311/115438362-34d76680-a205-11eb-85db-bdccad69e062.png)
 
 
 * To run NMJ-Analyser, click on “Process”. Depending on the machine, it may take few seconds to minutes.
